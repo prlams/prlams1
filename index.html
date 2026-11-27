@@ -166,6 +166,8 @@ header{
     display:flex;
     align-items:center;
     gap:12px;
+    flex-shrink:0;
+    text-decoration:none;
 }
 
 .logo-image{
@@ -174,6 +176,9 @@ header{
     object-fit:contain;
     display:block;
     filter:drop-shadow(0 2px 8px rgba(245,212,119,.12));
+    flex-shrink:0;
+    visibility:visible;
+    opacity:1;
 }
 
 .logo-icon{
@@ -1903,10 +1908,43 @@ footer{
         height:70px;
     }
 
-    .logo-image{
-        width:72px;
-        height:62px;
+    
+
+    .logo{
+    display:flex !important;
+    align-items:center;
+    gap:8px;
+    flex-shrink:0;
+    visibility:visible;
     }
+    
+    .logo-image{
+    display:block !important;
+    width:65px;
+    height:60px;
+    min-width:65px;
+    object-fit:contain;
+    flex-shrink:0;
+    visibility:visible;
+    opacity:1;
+    }
+    
+    .company-name{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    }
+    
+    .company-name > span{
+    font-size:27px;
+    white-space:nowrap;
+    }
+    
+    .company-name small{
+    font-size:6px;
+    letter-spacing:.6px;
+    }
+
 
     .logo-icon{
         font-size:32px;
